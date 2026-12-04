@@ -1,8 +1,6 @@
 ### Numair Ali
 **Founder & Lead Developer at [Tezuro](https://tezuro.com)** | **Computer Science @ McMaster University**
 
-Building end-to-end data lakehouse infrastructure, AI-driven insight engines, and automated media systems.
-
 ---
 
 ### What I'm Building
@@ -28,7 +26,7 @@ Building end-to-end data lakehouse infrastructure, AI-driven insight engines, an
 ---
 
 ### Activity & Contributions
-My primary repositories and CI/CD pipelines live on GitLab. The contribution graph below mirrors commit timestamps from my private GitLab repositories via an automated daily sync—no proprietary source code is exposed.
+My primary repositories and CI/CD pipelines live on GitLab. The contribution graph below mirrors commit timestamps from my private GitLab repositories via an automated daily sync.
 
 * **GitLab:** [gitlab.com/iamnumairali2020](https://gitlab.com/iamnumairali2020)
 * **LinkedIn:** [linkedin.com/in/alinumair](https://www.linkedin.com/in/alinumair)
